@@ -1,0 +1,2 @@
+# ci-mec-LogExtraction-ObjectCsvCreateUpdate
+JBS製オブジェクト管理ツールのログからERROR/WARN/FATALを抽出し部門ごとにSPOのドキュメントライブラリーへアップロード
